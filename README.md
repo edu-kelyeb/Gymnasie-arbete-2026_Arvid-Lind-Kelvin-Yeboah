@@ -51,3 +51,9 @@ PROBLEM: Vissa CSS-regler gjorde att knapparna och statistiksektionerna inte fun
 VAD SOM GJORDES: Vi skapade en Flask-server i app.py och en databasfil i database.py. Webbsidan kopplades till en MySQL-databas med parkeringsplatserna 001–204. API:n kan nu hämta alla parkeringsplatser och ändra status mellan ledig och upptagen när användaren klickar på en plats. JavaScript hämtar status från databasen och uppdaterar statistik, färger och filtreringen automatiskt.
 
 PROBLEM: Flask, MySQL och databaskopplingen behövde testas tillsammans för att säkerställa att statusändringar sparas och visas korrekt. Det räcker med att ett enda tecken gällande status och id bland annat var fel och hela databsen blev felkopplad så mycket felsökning krävdes kortfattat.
+
+24/11/2026- TISDAG
+VAD SOM GJORDES: Vi har gjort några ändringar i vår style.css kod som gör att vår hemsida/webbtjänst kan fungera på mobiler.Vi ändrade om i style.css koden och dessa ändringar gör det möjligt att när mobilen anpassas till mobil då ses hemsidan som vanligt och eftersom bilden är lite stor har vi lagt en horisontell rörelse till koden. Det möjliggör att man kan swipe höger och vänster för att komma till den parkeringsplatsen man vi komma till.
+
+PROBLEM: Bilden var för stor och behövdee där med göra funktioner som kunde ge användaren ett sätt att navigera till sina valda platser.
+
